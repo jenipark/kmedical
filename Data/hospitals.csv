@@ -1,0 +1,6 @@
+﻿hospital_id,hospital_name,korean_name,district,address,lat,lon,rating,reviews_count,is_night_open,spec_internal_medicine,spec_dermatology,spec_orthopedics,spec_emergency,spec_ent,spec_obgyn,spec_pediatrics,lang_ko,lang_en,lang_fil,lang_vi,lang_zh,lang_ru,lang_ne,lang_ja,lang_uz
+1,Sun Medical Center,선병원,Seo-gu,대전 서구 둔산중로 59,36.3453,127.387,4.2,820,1,1,0,1,1,1,0,1,1,1,1,0,1,0,0,0,0
+2,Chungnam National University Hospital,충남대학교병원,Jung-gu,대전 중구 문화로 282,36.3216,127.4196,4.4,1350,1,1,1,1,1,1,1,1,1,1,0,1,1,0,0,0,0
+3,Daejeon St. Mary's Hospital,대전성모병원,Jung-gu,대전 중구 대흥로 64,36.3254,127.4236,4.1,620,0,1,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+4,Eulji University Hospital,을지대학교병원,Seo-gu,대전 서구 둔덕로 95,36.353,127.3867,4.0,540,1,1,1,1,1,1,0,1,1,1,0,0,0,0,0,0,0
+5,Konyang University Hospital,건양대학교병원,Seo-gu,대전 서구 관저동로 158,36.3052,127.3408,4.3,910,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
